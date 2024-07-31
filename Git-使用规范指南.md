@@ -42,7 +42,7 @@
 - `test`：所有合并到 `test` 分支的操作需要通过提交 Pull Request 进行，并选择 `squash` 合并。
 - `main`：在 `test` 测试没有问题后，可以发布的版本合并到 `main` 分支。
 
-## 合并策略
+### 合并策略
 - 确保在合并到 `main` 分支前，在 `test` 分支进行充分的测试和验证。
 - `test` 分支合并到 `main` 分支，需要提交 Pull Request，只需要同步，**不要**选择 `squash` 合并
 
